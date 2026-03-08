@@ -1,0 +1,13 @@
+name: SSH Server Mode
+on:
+  workflow_dispatch:
+jobs:
+  ssh-access:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Mo cua Server SSH
+        uses: mxschmitt/action-tmate@v3
+        timeout-minutes: 360
